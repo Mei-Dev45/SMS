@@ -69,7 +69,7 @@ router.post("/login", async (req, res) => {
     const token = jwt.sign(
       { userId: user._id, role: user.role }, //role detection da macha
       process.env.JWT_TOKEN,
-      { expiresIn: "7d" }
+      { expiresIn: "1h" }
     );
 
     res.json({
